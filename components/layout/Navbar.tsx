@@ -342,7 +342,7 @@ export default function Navbar() {
               <div className="flex-shrink-0">
                 <Link href="/" className="flex items-center gap-4 group">
                   <Image
-                    src="/logo.webp"
+                    src="/SMHS_Christmas_Logo.png"
                     alt="Seedling Modern High School"
                     width={200}
                     height={60}
@@ -437,7 +437,7 @@ export default function Navbar() {
                 <div className="flex items-center justify-between p-3 border-b border-white/[0.06]">
                   <Link href="/" onClick={() => setIsOpen(false)}>
                     <Image
-                      src="/logo.webp"
+                      src="/SMHS_Christmas_Logo.png"
                       alt="Seedling Modern High School"
                       width={180}
                       height={54}
