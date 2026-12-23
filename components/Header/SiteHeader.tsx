@@ -62,11 +62,7 @@ export default function SiteHeader({ pathname = "/" }: { pathname?: string }) {
           <nav className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <div className="flex items-center justify-between h-[68px] gap-2">
               <Link href="/" className="flex items-center gap-3 flex-shrink-0 group">
-                <Image src="/logo.webp" alt="Seedling Modern High School" width={52} height={52} className="rounded-full object-cover" />
-                <div className="leading-tight">
-                  <p className="font-serif text-[13.5px] font-bold text-white tracking-widest uppercase">Seedling</p>
-                  <p className="text-[9px] text-white/70 tracking-[0.25em] uppercase">Modern High School</p>
-                </div>
+                <Image src="/SMHS_Christmas_Logo.png" alt="Seedling Modern High School" width={597} height={194} sizes="180px" className="h-14 w-auto object-contain" priority />
               </Link>
 
               <div className="hidden xl:flex flex-1 items-center justify-center gap-0 whitespace-nowrap">
@@ -100,11 +96,7 @@ export default function SiteHeader({ pathname = "/" }: { pathname?: string }) {
                 <div className="home-mobile-drawer fixed top-0 left-0 h-full w-[85vw] max-w-[340px] bg-white z-[220] flex flex-col shadow-2xl transition-transform duration-300 ease-in-out overflow-y-auto">
                   <div className="flex items-center justify-between px-5 py-4 border-b border-gray-100">
                     <Link href="/" data-home-menu-close className="flex items-center gap-2.5">
-                      <Image src="/logo.webp" alt="Seedling" width={44} height={44} className="rounded-full object-cover" />
-                      <div className="leading-tight">
-                        <p className="font-serif text-[12px] font-bold text-[#013975] tracking-widest uppercase">Seedling</p>
-                        <p className="text-[8px] text-gray-400 tracking-[0.2em] uppercase">Modern High School</p>
-                      </div>
+                      <Image src="/SMHS_Christmas_Logo.png" alt="Seedling Modern High School" width={597} height={194} sizes="150px" className="h-11 w-auto object-contain" />
                     </Link>
                     <button type="button" data-home-menu-close className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 hover:bg-gray-200 transition-colors" aria-label="Close menu">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
