@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "School Leadership Team | Seedling Modern High School",
-  description: "Meet the leadership team at Seedling Modern High School, Jaipur, and learn about the educators guiding the school's vision, academic excellence and student development.",
+  description: "Meet the leadership team at Seedling Modern High School, Jaipur, and learn about the educators guiding the school's vision and student development.",
   path: "/about/leadership",
 });
 import { cmsFetch } from "@/lib/cms";

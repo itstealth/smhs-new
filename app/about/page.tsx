@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About Us | CBSE School in Mahaveer Nagar Durgapura Jaipur",
   description:
-    "Founded in 1993, Seedling Modern High School in Durgapura, Jaipur offers holistic, value-based CBSE education. Meet our legacy, vision, and passionate faculty.",
+    "Founded in 1993, Seedling Modern High School in Durgapura, Jaipur offers holistic, value-based CBSE education. Meet our legacy, and passionate faculty.",
   path: "/about",
 });
 
