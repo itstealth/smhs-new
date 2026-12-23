@@ -1,6 +1,10 @@
+import path from "node:path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Pin the workspace root to this project. Without it, Turbopack picks up the
+  // stray pnpm-lock.yaml in the parent folder and watches every sibling project.
+  turbopack: { root: path.join(__dirname) },
   // Isolate generated route types when building a release beside the active build.
   typescript: { tsconfigPath: process.env.NEXT_TSCONFIG_PATH || "tsconfig.json" },
   // Keep release builds from exhausting the shared Windows host.
