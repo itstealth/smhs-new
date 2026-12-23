@@ -62,7 +62,7 @@ export default function SiteHeader({ pathname = "/" }: { pathname?: string }) {
           <nav className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <div className="flex items-center justify-between h-[68px] gap-2">
               <Link href="/" className="flex items-center gap-3 flex-shrink-0 group">
-                <Image src="/SMHS_Christmas_Logo.png" alt="Seedling Modern High School" width={597} height={194} sizes="180px" className="h-14 w-auto object-contain" priority />
+                <Image src="/SMHS_Christmas_Logo_White.png" alt="Seedling Modern High School" width={549} height={184} sizes="180px" className="h-14 w-auto object-contain" priority />
               </Link>
 
               <div className="hidden xl:flex flex-1 items-center justify-center gap-0 whitespace-nowrap">
